@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# uploaded user content
+backend/uploads/avatars/*
+!backend/uploads/avatars/.gitkeep
+
+# logs
+*.log
+npm-debug.log*
+logs/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# test artifacts
+coverage/
